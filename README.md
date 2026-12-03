@@ -44,7 +44,8 @@ The project workflow includes:
 - Stemming and lemmatization
 - TF-IDF feature extraction for applicable Machine Learning
   experiments
-Models Evaluated
+
+### Models Evaluated
 The project experiments with the following models:
 
 ## Machine Learning - Logistic Regression - Multinomial Naive Bayes - Linear Support Vector Classifier (Linear SVC) - Random Forest
