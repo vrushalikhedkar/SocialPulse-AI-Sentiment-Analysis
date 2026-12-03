@@ -50,22 +50,26 @@ The project experiments with the following models:
 Deep Learning - Artificial Neural Network (ANN) - Convolutional
 Neural Network (CNN) - Long Short-Term Memory (LSTM) - Bidirectional
 LSTM (BiLSTM)
-Recorded Model Results
+
+
+### Recorded Model Results
   Model                       Recorded Accuracy
-  CNN                                    75.27%
-Logistic Regression                    75.20%
-Linear SVC                             74.92%
-BiLSTM                                 74.65%
-ANN                                    73.75%
-Random Forest                          73.33%
-LSTM                                   72.16%
-Multinomial Naive Bayes                71.57%
+- CNN                                    75.27%
+- Logistic Regression                    75.20%
+- Linear SVC                             74.92%
+- BiLSTM                                 74.65%
+- ANN                                    73.75%
+- Random Forest                          73.33%
+- LSTM                                   72.16%
+- Multinomial Naive Bayes                71.57%
 
 These are the recorded results from the project experiments. The Machine
 Learning and Deep Learning experiments may use different feature
 representations or training runs, so the figures should not be treated
 as a strict like-for-like benchmark.
-Dashboard Features
+
+
+## Dashboard Features
 The Streamlit application provides:
 - Overview: sentiment totals, sentiment percentages, charts,
   frequent keywords, dataset insights, and recent analyzed posts.
