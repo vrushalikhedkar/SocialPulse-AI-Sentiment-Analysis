@@ -16,7 +16,8 @@ The application classifies comments into three sentiment categories:
 
 The project includes data exploration, text preprocessing, model
 experimentation, and an interactive Streamlit dashboard.
-Project Objectives
+
+## Project Objectives
 - Understand sentiment patterns in social media posts.
 - Prepare and clean text data for analysis.
 - Explore and compare Machine Learning and Deep Learning approaches.
