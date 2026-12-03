@@ -6,6 +6,9 @@ SocialPulse AI is a sentiment analysis project that uses Machine
 Learning, Deep Learning, and Natural Language Processing (NLP) to
 understand opinions expressed in social media text.
 
+### Dashboard Overview
+![Dashboard](SocialPulse_AI_LinkedIn_1280x640.png)
+
 The application classifies comments into three sentiment categories:
 - Positive -- expresses satisfaction, appreciation, or a
   favourable opinion.
