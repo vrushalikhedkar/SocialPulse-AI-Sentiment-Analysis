@@ -13,6 +13,7 @@ The application classifies comments into three sentiment categories:
   unfavourable opinion.
 - Neutral -- expresses information or an opinion without a clearly
   positive or negative tone.
+
 The project includes data exploration, text preprocessing, model
 experimentation, and an interactive Streamlit dashboard.
 Project Objectives
