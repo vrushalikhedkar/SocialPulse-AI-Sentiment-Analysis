@@ -1,5 +1,7 @@
-SocialPulse AI -- Social Media Sentiment Analysis
-Project Overview
+# SocialPulse AI -- Social Media Sentiment Analysis
+
+## Project Overview
+
 SocialPulse AI is a sentiment analysis project that uses Machine
 Learning, Deep Learning, and Natural Language Processing (NLP) to
 understand opinions expressed in social media text.
