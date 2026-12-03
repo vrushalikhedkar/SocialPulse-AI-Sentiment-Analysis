@@ -45,12 +45,12 @@ The project workflow includes:
 - TF-IDF feature extraction for applicable Machine Learning
   experiments
 
-### Models Evaluated
+## Models Evaluated
 The project experiments with the following models:
 
-## Machine Learning - Logistic Regression - Multinomial Naive Bayes - Linear Support Vector Classifier (Linear SVC) - Random Forest
+### Machine Learning - Logistic Regression - Multinomial Naive Bayes - Linear Support Vector Classifier (Linear SVC) - Random Forest
 
-## Deep Learning - Artificial Neural Network (ANN) - Convolutional Neural Network (CNN) - Long Short-Term Memory (LSTM) - Bidirectional LSTM (BiLSTM)
+### Deep Learning - Artificial Neural Network (ANN) - Convolutional Neural Network (CNN) - Long Short-Term Memory (LSTM) - Bidirectional LSTM (BiLSTM)
 
 
 ### Recorded Model Results
