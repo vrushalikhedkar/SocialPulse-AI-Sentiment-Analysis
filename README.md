@@ -27,8 +27,7 @@ Dataset
 The project uses the Twitter US Airline Sentiment dataset from
 Kaggle.
 
-Dataset source: Twitter US Airline Sentiment --
-Kaggle
+## Dataset source: Twitter US Airline Sentiment -- Kaggle
 
 The dataset contains tweets about US airlines and sentiment labels. The
 project uses tweet text and sentiment information for analysis and model
@@ -46,8 +45,7 @@ The project workflow includes:
 Models Evaluated
 The project experiments with the following models:
 
-Machine Learning - Logistic Regression - Multinomial Naive Bayes -
-Linear Support Vector Classifier (Linear SVC) - Random Forest
+## Machine Learning - Logistic Regression - Multinomial Naive Bayes - Linear Support Vector Classifier (Linear SVC) - Random Forest
 
 Deep Learning - Artificial Neural Network (ANN) - Convolutional
 Neural Network (CNN) - Long Short-Term Memory (LSTM) - Bidirectional
